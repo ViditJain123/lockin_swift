@@ -20,6 +20,8 @@ struct ContentView: View {
                         DesiredScreenTimeQuestionView()
                     case .appsQuestion:
                         AppsQuestionView()
+                    case .solutionReveal:
+                        SolutionRevealView()
                     case .socialProof:
                         SocialProofView()
                     case .paywall:

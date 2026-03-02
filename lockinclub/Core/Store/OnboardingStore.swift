@@ -3,7 +3,7 @@ import SwiftUI
 @Observable
 class OnboardingStore {
     var currentStep: Int = 0
-    var totalSteps: Int = 8
+    var totalSteps: Int = 9
     var userName: String = ""
     var selectedGoals: Set<String> = []
     var selectedApps: Set<String> = []

@@ -6,6 +6,7 @@ enum OnboardingDestination: Hashable {
     case screenTimeQuestion
     case desiredScreenTimeQuestion
     case appsQuestion
+    case solutionReveal
     case socialProof
     case paywall
 }

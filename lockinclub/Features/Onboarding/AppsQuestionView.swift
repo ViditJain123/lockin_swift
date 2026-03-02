@@ -64,7 +64,7 @@ struct AppsQuestionView: View {
                 title: "Continue",
                 action: {
                     store.goToNextStep()
-                    store.navigationPath.append(OnboardingDestination.socialProof)
+                    store.navigationPath.append(OnboardingDestination.solutionReveal)
                 },
                 disabled: !store.canContinueFromApps
             )
